@@ -1,0 +1,1 @@
+Javascript is the most dynamic option to chose for games that are web-based. JS gives the possibility to advance with the option mechanism and give the player the best experience. JS can also handle crashes.  
